@@ -27,6 +27,7 @@ const App: React.FC = () => {
   return (
     <div className="portfolio-app">
       {/* page introduction */}
+      <DotPattern />
       <header className="portfolio-header">
         <div className="container">
           <h1 className="matrix-title">
@@ -43,7 +44,6 @@ const App: React.FC = () => {
         <div className="container">
           {/* personal introduction */}
           <section className="portfolio-section">
-            <DotPattern />
             <h2 className="section-title">about</h2>
             <div className="content-text">
               <p>
