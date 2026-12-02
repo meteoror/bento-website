@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import ResponseBox from "../components/ResponseBox";
 import DrawingBox from "../components/DrawingBox";
+import DotPattern from "../components/DotPattern";
 
 const App: React.FC = () => {
   const [statusMessage, setStatusMessage] = useState("");
@@ -22,6 +23,7 @@ const App: React.FC = () => {
     setStatusMessage(message);
   };
 
+  // THIS IS WHERE ALL THE STUFF IS 
   return (
     <div className="portfolio-app">
       {/* page introduction */}
@@ -41,6 +43,7 @@ const App: React.FC = () => {
         <div className="container">
           {/* personal introduction */}
           <section className="portfolio-section">
+            <DotPattern />
             <h2 className="section-title">about</h2>
             <div className="content-text">
               <p>
