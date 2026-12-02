@@ -116,6 +116,7 @@ body {
 .matrix-link {
   color: var(--accent-green);
   text-decoration: none;
+  border-bottom: 1px dotted rgba(0, 255, 136, 0.5);
   transition: all 0.3s var(--transition-smooth);
 }
 
@@ -128,6 +129,7 @@ body {
 /* reusable content cards */
 .portfolio-box {
   background: var(--card-bg);
+  border: 1px solid rgba(255, 255, 255, 0.05);
   border-radius: 12px;
   padding: 1.5rem;
   transition: all 0.3s var(--transition-smooth);
@@ -146,6 +148,7 @@ body {
   width: 100%;
   min-height: 300px;
   background: var(--primary-bg);
+  border: 1px solid rgba(0, 255, 136, 0.2);
   border-radius: 8px;
   position: relative;
   overflow: hidden;
@@ -190,6 +193,7 @@ body {
 /* submission feedback */
 .matrix-toast {
   background: linear-gradient(135deg, rgba(0, 255, 136, 0.1) 0%, rgba(10, 10, 10, 0.9) 100%) !important;
+  border: 1px solid var(--accent-green) !important;
   color: var(--accent-green) !important;
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
@@ -202,6 +206,7 @@ body {
 /* form controls */
 .form-control {
   background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid rgba(0, 255, 136, 0.1) !important;
   color: var(--text-primary) !important;
   transition: all 0.3s var(--transition-smooth);
 }
@@ -241,6 +246,7 @@ body {
 .btn-outline-danger,
 .btn-outline-secondary {
   background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
   color: var(--text-primary) !important;
   transition: all 0.3s var(--transition-smooth) !important;
 }
@@ -330,6 +336,7 @@ body {
 .gallery-image {
   width: 100%;
   border-radius: 8px;
+  border: 1px solid rgba(0, 255, 136, 0.15);
   background: var(--primary-bg);
   display: block;
 }
@@ -339,6 +346,7 @@ body {
   word-break: break-word;
   color: var(--text-primary);
   background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(0, 255, 136, 0.1);
   border-radius: 8px;
   padding: 0.75rem;
   margin: 0;
