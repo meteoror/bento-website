@@ -34,7 +34,7 @@ export default function DotPattern() {
         W: 2048,
         H: 512,
         background: "#111111",
-        transparent: true,
+        transparent: false,
         seed: 199534,
         playing: true,
         layers: [
