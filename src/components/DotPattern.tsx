@@ -21,8 +21,8 @@ export default function DotPattern() {
 
       canvas {
         display: block;
-        width: min(100vw, 100vh * 4);
-        height: min(100vh, 100vw / 4);
+        width: 100%;
+        height: 100%;
       }
     </style>
   </head>
@@ -303,19 +303,29 @@ export default function DotPattern() {
 </html>`;
 
   return (
-    <iframe
-      title="Dot pattern"
-      aria-hidden="true"
-      tabIndex={-1}
-      sandbox="allow-scripts"
+    <div
       style={{
-        display: "block",
         width: "100%",
-        height: "100%",
-        border: 0,
-        pointerEvents: "auto",
+        aspectRatio: "4 / 1",
+        position: "relative",
+        overflow: "hidden",
       }}
-      srcDoc={srcDoc}
-    />
+    >
+      <iframe
+        title="Dot pattern"
+        aria-hidden="true"
+        tabIndex={-1}
+        sandbox="allow-scripts"
+        style={{
+          position: "absolute",
+          inset: 0,
+          width: "100%",
+          height: "100%",
+          border: 0,
+          pointerEvents: "auto",
+        }}
+        srcDoc={srcDoc}
+      />
+    </div>
   );
 }
